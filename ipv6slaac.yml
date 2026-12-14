@@ -1,38 +1,52 @@
-name: ipv6slaac
-#mgmt:
-  #network: lan
-  #bridge: br-clab1
+name: slaac-lab
+
+
 topology:
   nodes:
-    router1:
-      kind: linux
-      image: quay.io/frrouting/frr:8.4.1
-      binds:
-        - router1/daemons:/etc/frr/daemons
-        - router1/frr.conf:/etc/frr/frr.conf
-      exec:
-       - "sysctl -w net.ipv6.conf.all.forwarding=1"
 
+    router-nokia:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:24.10.1
+      type: ixr-d3
+      #startup-config: configs/router.cfg 
+
+    switch-nokia:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:24.10.1
+      type: ixr-d3
+      #startup-config: configs/switch.cfg 
     
     PC1:
       kind: linux
-      image: esanchezv/bettercapweb:latest
+      image: docker.io/esanchezv/kaliipv6:latest 
       exec:
       - ip -6 route del default dev eth0
-      ports:
-        - 8081:8081/tcp
-          
+
     PC2:
       kind: linux
-      image: bettercap/bettercap:latest
+      image: docker.io/esanchezv/kaliipv6:latest 
       exec:
       - ip -6 route del default dev eth0
-      
 
-    #br-clab1:
-      #kind: bridge
+    PC3:
+      kind: linux
+      image: docker.io/esanchezv/kaliipv6:latest 
+      exec:
+      - ip -6 route del default dev eth0 
+
+    PC4:
+      kind: linux
+      image: docker.io/esanchezv/kaliipv6:latest 
+      exec:
+      - ip -6 route del default dev eth0  
+                
+   
        
   links:
-   - endpoints: ["router1:eth1", "PC1:eth1"]
-   - endpoints: ["router1:eth2", "PC2:eth1"]
+   - endpoints: ["router-nokia:e1-1", "switch-nokia:e1-1"]
+   - endpoints: ["switch-nokia:e1-2", "PC1:eth1"]
+   - endpoints: ["switch-nokia:e1-3", "PC2:eth1"]
+   - endpoints: ["switch-nokia:e1-4", "PC3:eth1"]
+   - endpoints: ["switch-nokia:e1-5", "PC4:eth1"]
+   
    
