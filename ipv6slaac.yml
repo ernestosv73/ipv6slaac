@@ -19,7 +19,7 @@ topology:
     aruba:
       kind: aruba_aoscx 
       image: vrnetlab/aruba_arubaos-cx:20210610000730
-      #startup-config: cfgaccess.txt  
+      startup-config: configs/cfg_aruba.txt  
     
     PC1:
       kind: linux
