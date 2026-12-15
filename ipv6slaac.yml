@@ -8,7 +8,7 @@ topology:
       kind: nokia_srlinux
       image: ghcr.io/nokia/srlinux:26.3.2
       type: ixr-d3
-      #startup-config: configs/router.cfg 
+      startup-config: configs/router.cfg 
 
     switch-nokia:
       kind: nokia_srlinux
