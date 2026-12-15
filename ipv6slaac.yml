@@ -10,11 +10,16 @@ topology:
       type: ixr-d3
       startup-config: configs/router.cfg 
 
-    switch-nokia:
-      kind: nokia_srlinux
-      image: ghcr.io/nokia/srlinux:26.3.2
-      type: ixr-d3
-      startup-config: configs/switch.cfg 
+    #switch-nokia:
+      #kind: nokia_srlinux
+      #image: ghcr.io/nokia/srlinux:26.3.2
+      #type: ixr-d3
+      #startup-config: configs/switch.cfg 
+
+    aruba:
+      kind: aruba_aoscx 
+      image: vrnetlab/aruba_arubaos-cx:20210610000730
+      #startup-config: cfgaccess.txt  
     
     PC1:
       kind: linux
