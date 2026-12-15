@@ -1,0 +1,8 @@
+conf t
+vlan 10
+exit
+interface 1/1/1-1/1/5
+no routing
+vlan access 10
+no shutdown
+exit
