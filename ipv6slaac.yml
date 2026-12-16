@@ -10,16 +10,16 @@ topology:
       type: ixr-d3
       startup-config: configs/router.cfg 
 
-    switch-nokia:
-      kind: nokia_srlinux
-      image: ghcr.io/nokia/srlinux:26.3.2
-      type: ixr-d3
-      startup-config: configs/switch.cfg 
+    #switch-nokia:
+      #kind: nokia_srlinux
+      #image: ghcr.io/nokia/srlinux:26.3.2
+      #type: ixr-d3
+      #startup-config: configs/switch.cfg 
 
-    #aruba:
-      #kind: aruba_aoscx 
-      #image: vrnetlab/aruba_arubaos-cx:20210610000730
-      #startup-config: configs/cfg_aruba.txt  
+    aruba:
+      kind: aruba_aoscx 
+      image: vrnetlab/aruba_arubaos-cx:20210610000730
+      startup-config: configs/cfg_aruba.txt  
     
     PC1:
       kind: linux
@@ -51,16 +51,16 @@ topology:
    
        
   links:
-   - endpoints: ["router-nokia:e1-1", "switch-nokia:e1-1"]
-   - endpoints: ["switch-nokia:e1-2", "PC1:eth1"]
-   - endpoints: ["switch-nokia:e1-3", "PC2:eth1"]
-   - endpoints: ["switch-nokia:e1-4", "PC3:eth1"]
-   - endpoints: ["switch-nokia:e1-5", "PC4:eth1"]
+   #- endpoints: ["router-nokia:e1-1", "switch-nokia:e1-1"]
+   #- endpoints: ["switch-nokia:e1-2", "PC1:eth1"]
+   #- endpoints: ["switch-nokia:e1-3", "PC2:eth1"]
+   #- endpoints: ["switch-nokia:e1-4", "PC3:eth1"]
+   #- endpoints: ["switch-nokia:e1-5", "PC4:eth1"]
 
-   #- endpoints: ["router-nokia:e1-1", "aruba:eth1"]
-   #- endpoints: ["aruba:eth2", "PC1:eth1"]
-   #- endpoints: ["aruba:eth3", "PC2:eth1"]
-   #- endpoints: ["aruba:eth4", "PC3:eth1"]
-   #- endpoints: ["aruba:eth5", "PC4:eth1"]
+   - endpoints: ["router-nokia:e1-1", "aruba:eth1"]
+   - endpoints: ["aruba:eth2", "PC1:eth1"]
+   - endpoints: ["aruba:eth3", "PC2:eth1"]
+   - endpoints: ["aruba:eth4", "PC3:eth1"]
+   - endpoints: ["aruba:eth5", "PC4:eth1"]
    
    
