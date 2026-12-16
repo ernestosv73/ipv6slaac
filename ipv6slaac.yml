@@ -51,11 +51,11 @@ topology:
    
        
   links:
-   - endpoints: ["router-nokia:e1-1", "switch-nokia:e1-1"]
-   - endpoints: ["switch-nokia:e1-2", "PC1:eth1"]
-   - endpoints: ["switch-nokia:e1-3", "PC2:eth1"]
-   - endpoints: ["switch-nokia:e1-4", "PC3:eth1"]
-   - endpoints: ["switch-nokia:e1-5", "PC4:eth1"]
+   #- endpoints: ["router-nokia:e1-1", "switch-nokia:e1-1"]
+   #- endpoints: ["switch-nokia:e1-2", "PC1:eth1"]
+   #- endpoints: ["switch-nokia:e1-3", "PC2:eth1"]
+   #- endpoints: ["switch-nokia:e1-4", "PC3:eth1"]
+   #- endpoints: ["switch-nokia:e1-5", "PC4:eth1"]
 
    - endpoints: ["router-nokia:e1-1", "aruba:eth1"]
    - endpoints: ["aruba:eth2", "PC1:eth1"]
