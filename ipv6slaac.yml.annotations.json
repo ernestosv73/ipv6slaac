@@ -1,0 +1,60 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "scriptButtonAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "router-nokia",
+      "interfacePattern": "e1-{n}",
+      "position": {
+        "x": 260,
+        "y": 360
+      }
+    },
+    {
+      "id": "switch-nokia",
+      "interfacePattern": "e1-{n}",
+      "position": {
+        "x": 420,
+        "y": 360
+      },
+      "icon": "switch"
+    },
+    {
+      "id": "PC1",
+      "position": {
+        "x": 560,
+        "y": 420
+      }
+    },
+    {
+      "id": "PC2",
+      "position": {
+        "x": 440,
+        "y": 180
+      }
+    },
+    {
+      "id": "PC3",
+      "position": {
+        "x": 440,
+        "y": 540
+      }
+    },
+    {
+      "id": "PC4",
+      "position": {
+        "x": 560,
+        "y": 280
+      }
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {
+    "nodeStyle": "boxed"
+  }
+}
