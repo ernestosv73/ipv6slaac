@@ -1,6 +1,9 @@
+# 📡 Fundamentos del Protocolo IPv6
 
-# Fundamentos del Protocolo IPv6
-## Práctica de laboratorio con Containerlab
+> Práctica de Laboratorio: Autoconfiguración de direcciones IPv6 SLAAC con **Containerlab** y **GitHub Codespaces**. 
+
+[![Containerlab](https://img.shields.io/badge/Containerlab-topology-blue?logo=docker)](https://containerlab.dev/)
+[![GitHub Codespaces](https://img.shields.io/badge/GitHub-Codespaces-181717?logo=github)](https://github.com/features/codespaces)
 
 Descripción del entorno de trabajo, archivos necesarios y deploy de la Topología
 
