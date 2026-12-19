@@ -1,5 +1,6 @@
 
-# Topología Laboratorio IPv6 SLAAC 
+# Fundamentos del Protocolo IPv6
+## Práctica de laboratorio con Containerlab
 
 Descripción del entorno de trabajo, archivos necesarios y deploy de la Topología
 
